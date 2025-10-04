@@ -4,4 +4,4 @@ def listar_contatos(contatos):
     else:
         print("Lista de Contatos:")
         for indice, contato in enumerate(contatos, start=1):
-            print(f"\n{indice}. {contato['nome']} - {contato['telefone']}\n")
+            print(f"\n{indice}. {contato['nome']} - {contato['telefone']}")
